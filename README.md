@@ -1,5 +1,7 @@
 # 台股 AI 智慧選股工作台 V2.0｜網頁版
 
+## 👉 線上使用：[https://linhinet7451.github.io/twstock-ai/](https://linhinet7451.github.io/twstock-ai/)
+
 手機就能方便使用的靜態網頁版，提供台灣上市、上櫃股票及 ETF 的**盤後**行情分析、技術選股、進場策略規劃、新聞查詢、Gemini AI 解讀與歷史訊號統計。純前端（HTML/CSS/JS），**可直接部署在 GitHub Pages**，不需要伺服器、不需要資料庫主機。
 
 更新紀錄見 [CHANGELOG.md](CHANGELOG.md)。
